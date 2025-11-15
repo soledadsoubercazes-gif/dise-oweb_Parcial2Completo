@@ -1,0 +1,62 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: auto;
+}
+
+section {
+    display: flex;
+    align-items: center
+}
+
+article {
+    width: 50%;
+    padding: 40px;
+}
+
+.columizq {
+    width: 35%;
+    text-align: justify;
+
+}
+
+.columdr {
+    width: 70%;
+}
+
+.esparrafo {
+    margin: 0px 0px 50px 0px;
+  
+}
+
+.imgdritems {
+    align-items: flex-end;
+}
+
+.audio {
+    width: 300px;                      
+    margin: 20px 0px 0px 40px;        
+    padding: 8px;                       
+    background: #0f003b;    
+    border-radius: 10px;
+    backdrop-filter: blur(3px);
+    border: 1.5px solid #00ffff66;
+    box-shadow: 
+        0 0 6px #00ffff80,
+        0 0 12px #00b4ff59;
+}
+
+#h1 {
+        text-align: center;
+        font-family: "tipo";
+        color: #FFD300;
+        margin: 0rem 0rem 0rem 1.5rem;
+    }
+ 
+
+
+

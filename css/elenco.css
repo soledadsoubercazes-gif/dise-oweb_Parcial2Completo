@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: auto;
+}
+
+section {
+    display: flex;
+    align-items: center
+}
+
+article {
+    margin: 28px;
+}
+
+p {
+    text-align: center;
+}
+
+.esparraf1 {
+    margin: 30px 0px 0px 0px;
+}
+
+.esparraf2 {
+    margin: 10px 0px 0px 0px;
+}
